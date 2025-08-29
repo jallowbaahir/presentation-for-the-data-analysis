@@ -1,0 +1,95 @@
+---
+title: "Closing Ceremony Presentation: Data Analysis Cohort 3"
+author: "Ebrima Baahir Jallow,
+          Assistant Trainer"
+date: "2025-08-05"
+output:
+  ioslides_presentation:
+    widescreen: true
+    transition: default
+---
+
+# Welcome Remarks
+
+- Distinguished students, facilitators, and colleagues.
+- Welcome to the **certificate issuance ceremony**.
+- This marks the conclusion of our **1-month intensive training** in:
+  - Research Methodology
+  - SPSS, STATA
+  - EViews, and R
+
+
+
+# Motivation for the Training
+
+- Equip students with practical skills in **data analysis and research**
+- Bridge the gap between academic theory and **real-world application**
+- Foster confidence in using statistical software tools (SPSS, STATA, EViews, R)
+- Encourage independent thinking and evidence-based academic writing
+
+
+# Training Overview
+
+- **Duration:** 4 weeks (4th July to 3rd August 2025)
+- **Software Tools Covered:**
+  - SPSS
+  - STATA
+  - EViews
+  - R
+- **Core Module:** Research Methodology
+
+# Objectives of the Training
+
+- Build capacity in relevant statistical tools
+- Understand foundational and advanced econometric techniques
+- Apply data analysis in real-world research
+
+
+# Key Highlights
+
+- Data cleaning and visualization
+- Descriptive and inferential statistics
+- Regression modeling and time series forecasting
+- Application of EViews in macroeconomic analysis
+- R scripting
+
+
+# Participant Engagement
+
+- Group discussions
+- Hands-on exercises
+- Outstanding participation and commitment shown throughout
+
+
+
+# Gratitude to Students, Coordinators & Invited Guesses
+
+- Sincere thanks to all **students** for their commitement and patience
+- Appreciation to **coordinating committee** for the well coordinated program
+- Recognition of the presence of the invited guesses
+
+
+# Certificate Presentation
+
+- Today, we celebrate your efforts and growth
+- Certificates recognize:
+  - Dedication
+  - Participation
+  - Completion of training
+- Let this be the start of your data-driven journey
+
+
+# Looking Ahead
+
+- Keep building your skills—**"data is the engine of the 21st Century"**
+- Apply your knowledge in **research** and **article writing**
+- Form networks, share knowledge, and **keep learning**
+- Your journey in data and research has just begun
+
+
+
+# Thank You
+
+**Congratulations to All Participants!**
+
+**Let’s continue learning, collaborating, and growing together.**
